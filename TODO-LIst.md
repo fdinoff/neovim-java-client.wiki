@@ -8,3 +8,5 @@ Listed in no particular order.
 - [ ] Consider wrapping options and internal variables in classes to hide the Class/TypeReferences from the user. Example https://github.com/fdinoff/neovim-java-client/commit/8e8821f7a612a2cd987ccd620112cce42882d977
 - [ ] Figure out how to integrate the neovim abstract gui interface (However I think this is mostly undocumented at the moment)
 - [ ] Documentation: Most of this could probably be taken from the comments the [neovim source](https://github.com/neovim/neovim/tree/master/src/nvim/api)
+- [ ] Add a remote plugin java provider
+- [ ] Add custom annotation for Commands/Autocommands (Like the python client)
