@@ -1,5 +1,3 @@
-# TODO List
-
 Listed in no particular order.
 
 - [ ] Figure out if methods should take `String` or `byte[]`. Currently using a mix of both
