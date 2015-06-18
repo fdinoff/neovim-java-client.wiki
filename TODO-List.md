@@ -10,3 +10,9 @@ Listed in no particular order.
 - [ ] Documentation: Most of this could probably be taken from the comments the [neovim source](https://github.com/neovim/neovim/tree/master/src/nvim/api)
 - [ ] Add a remote plugin java provider
 - [ ] Add custom annotation for Commands/Autocommands (Like the python client)
+
+## Wish list?
+
+- [ ] Compile time code generation to deserialize msgpack objects (instead of jackson-databind)
+    - This would either need to be faster, or easier to debug (cleaner stack trace)
+    - Should still be easy to use
