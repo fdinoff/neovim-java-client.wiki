@@ -10,6 +10,7 @@ Listed in no particular order.
 - [ ] Documentation: Most of this could probably be taken from the comments the [neovim source](https://github.com/neovim/neovim/tree/master/src/nvim/api)
 - [ ] Add a remote plugin java provider
 - [ ] Add custom annotation for Commands/Autocommands (Like the python client)
+- [ ] Error Handling: Since notifications ignore return values, they can fail silently. I guess everything should be changed to requests and propagate the exceptions to caller.
 
 ## Wish list?
 
